@@ -58,6 +58,9 @@ export async function updateSession(request: NextRequest) {
     url.pathname = "/auth/login";
     return NextResponse.redirect(url);
   }
+  //so basically on all other routes other /login and /auth the site remains protected, right
+  //is it possible to separate the api query part out?
+  //think over it and implement/scratch it later
 
   // IMPORTANT: You *must* return the supabaseResponse object as it is.
   // If you're creating a new response object with NextResponse.next() make sure to:
